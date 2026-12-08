@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-04T19:36:44Z",
- "count": 556,
- "total_records": 659,
+ "generated_at": "2026-12-08T22:13:06Z",
+ "count": 560,
+ "total_records": 663,
  "crimes": [
+  {
+   "report_number": "2026-12050070",
+   "agency": "FSUPD",
+   "crime_type": "Other- PETIT THEFT 1ST DEG $100 LESS THAN $750",
+   "crime_date": "2026-12-05T11:15:00",
+   "report_date": "2026-12-05T14:34:00",
+   "location": "1110 W CALL ST , Tallahassee, FL 32306",
+   "disposition": "Inactive",
+   "latitude": 30.4443586,
+   "longitude": -84.2993752
+  },
+  {
+   "report_number": "2026-12040092",
+   "agency": "FSUPD",
+   "crime_type": "driver of a vehicle shall not back the same unless such movement can be made with safety and w/o interfering with other traffic",
+   "crime_date": "2026-12-04T13:35:00",
+   "report_date": "2026-12-04T13:35:00",
+   "location": "1021 ATOMIC WAY , Tallahassee, FL 32306",
+   "disposition": "Cleared by Citation",
+   "latitude": 30.4465818,
+   "longitude": -84.3009429
+  },
+  {
+   "report_number": "2026-12040084",
+   "agency": "FSUPD",
+   "crime_type": "DRIVE WHILE LIC SUSP HABITUAL OFFENDER",
+   "crime_date": "2026-12-04T12:48:00",
+   "report_date": "2026-12-04T12:48:00",
+   "location": "DEWEY ST/W TENNESSEE ST , TALLAHASSEE, FL 32304",
+   "disposition": "Cleared by Arrest",
+   "latitude": 30.4445833,
+   "longitude": -84.2941759
+  },
   {
    "report_number": "2026-12040020",
    "agency": "FSUPD",
@@ -24,6 +57,17 @@
    "disposition": "Cleared by Arrest",
    "latitude": 30.4388452,
    "longitude": -84.3000895
+  },
+  {
+   "report_number": "2026-12050083",
+   "agency": "FSUPD",
+   "crime_type": "PETIT THEFT 2ND DEG",
+   "crime_date": "2026-12-04T00:01:00",
+   "report_date": "2026-12-05T15:46:00",
+   "location": "714 UNIVERSITY WAY , Tallahassee, FL 32306",
+   "disposition": "Inactive",
+   "latitude": 30.4405403,
+   "longitude": -84.2952096
   },
   {
    "report_number": "2026-12030183",
