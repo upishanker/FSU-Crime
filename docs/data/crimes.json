@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-10T01:17:53Z",
- "count": 563,
- "total_records": 666,
+ "generated_at": "2026-12-12T03:57:50Z",
+ "count": 564,
+ "total_records": 667,
  "crimes": [
+  {
+   "report_number": "2026-12100128",
+   "agency": "FSUPD",
+   "crime_type": "Petit theft Property value $100 but less than $750",
+   "crime_date": "2026-12-10T18:50:00",
+   "report_date": "2026-12-10T22:46:00",
+   "location": "127 HONORS WAY , TALLAHASSEE, FL 32306",
+   "disposition": "Open/Pending",
+   "latitude": 30.4419238,
+   "longitude": -84.2936745
+  },
   {
    "report_number": "2026-12080129",
    "agency": "FSUPD",
