@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T08:19:24Z",
- "count": 565,
- "total_records": 673,
+ "generated_at": "2026-12-16T04:56:46Z",
+ "count": 566,
+ "total_records": 674,
  "crimes": [
   {
    "report_number": "2026-12100128",
@@ -57,6 +57,17 @@
    "disposition": "Inactive",
    "latitude": 30.4443586,
    "longitude": -84.2993752
+  },
+  {
+   "report_number": "2026-12140050",
+   "agency": "FSUPD",
+   "crime_type": "Petit theft Property value $100 but less than $750",
+   "crime_date": "2026-12-04T17:00:00",
+   "report_date": "2026-12-14T09:38:00",
+   "location": "1115 W CALL ST , Tallahassee, FL 32306",
+   "disposition": "Open/Pending",
+   "latitude": 30.4442011,
+   "longitude": -84.2994469
   },
   {
    "report_number": "2026-12040092",
